@@ -11,7 +11,7 @@ Beyond the clinical prediction model, this project also simulates the spread of 
 
 The entire pipeline is visualised through a Streamlit app and includes model predictions, explainability tools (SHAP) as well as a real-time network-based misinformation simulation.
 
-[Link to App](https://cognitiveaitriage-2plx4xsurhefazmikqy2ai.streamlit.app/)
+[Link to App](https://cognitiveaitriage-4gdsg9q9sbw5umqbefqzko.streamlit.app/)
 
 ## Key Features
 * Multimodal Input: Combines features from audio (MFCC), image (ResNet), physiological signals and PHQ-8 scores.
