@@ -1,5 +1,3 @@
-Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
-
 # Resource Allocation using Multimodal AI with Misinformation Mitigation in Healthcare
 This project presents a comprehensive multimodal AI framework designed to predict mental health severity, particularly in the context of Alzheimer's disease, by leveraging diverse data sources:
 
